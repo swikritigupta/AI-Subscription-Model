@@ -7,27 +7,47 @@
  */
 public class AIModel
 {
-    // instance variables - replace the example below with your own
-    private int x;
-
-    /**
-     * Constructor for objects of class AIModel
-     */
-    public AIModel()
+    //attributes
+    private String modelName;
+    private double price;
+    private int modelParameterCount;
+    private String contextWindowSize;
+    
+    //constructor
+    public AIModel(String modelName,double price, int modelParameterCount, String contextWindowSize)
     {
-        // initialise instance variables
-        x = 0;
+        this.modelName=modelName;
+        this.price=price;
+        this.modelParameterCount=modelParameterCount;
+        this.contextWindowSize=contextWindowSize;
     }
-
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public int sampleMethod(int y)
-    {
-        // put your code here
-        return x + y;
+    
+    //modelName getter
+    public String getModelName(){
+        return this.modelName;
+    }
+    
+    //price getter
+    public double getPrice(){
+        return this.price;
+    }
+    
+    //modelParameterCount getter
+    public int getModelParameterCount(){
+        return this.modelParameterCount;
+    }
+    
+    //contextWindowSize getter
+    public String getContextWindowSize(){
+        return this.contextWindowSize;
+    }
+    
+    //display method
+    public String display(){
+          return "AI Model Details\n"
+         + "Model Name: " + this.modelName + "\n"
+         + "Price (per 1 Lakh tokens): " + this.price + "\n"
+         + "Parameter Count (in billions): " + this.modelParameterCount + "\n"
+         + "Context Window Size: " + this.contextWindowSize;
     }
 }
