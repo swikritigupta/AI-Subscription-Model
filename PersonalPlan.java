@@ -5,29 +5,19 @@
  * @author (your name)
  * @version (a version number or a date)
  */
-public class PersonalPlan
+public class PersonalPlan extends AIModel
 {
-    // instance variables - replace the example below with your own
-    private int x;
-
-    /**
-     * Constructor for objects of class PersonalPlan
-     */
-    public PersonalPlan()
-    {
-        // initialise instance variables
-        x = 0;
+    private int remainingPrompts;
+   
+    //constructor
+    public PersonalPlan(String modelName,double price, int modelParameterCount, String contextWindowSize,int remainingPrompts){
+       super(modelName,price,modelParameterCount,contextWindowSize);
+       this.remainingPrompts=remainingPrompts;
     }
-
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public int sampleMethod(int y)
-    {
-        // put your code here
-        return x + y;
-    }
+    
+    //method to buy prompts
+    
+    
+    
+   
 }
