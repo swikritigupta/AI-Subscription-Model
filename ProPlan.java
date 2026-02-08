@@ -34,4 +34,10 @@ public class ProPlan extends AIModel
                    "Remaining slots: " + availableTeamSlots; 
     }
     
+    //display with Overriding
+    @Override
+    public String display(){
+        return super.display() + 
+            "Available Team Slots: " + availableTeamSlots + "\n";
+    }
 }
