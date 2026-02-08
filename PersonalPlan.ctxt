@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=PersonalPlan
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ PersonalPlan\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=modelName\ price\ modelParameterCount\ contextWindowSize\ remainingPrompts
+comment1.target=PersonalPlan(java.lang.String,\ double,\ int,\ java.lang.String,\ int)
+comment2.params=numberOfPrompts
+comment2.target=java.lang.String\ buyPrompts(int)
+numComments=3

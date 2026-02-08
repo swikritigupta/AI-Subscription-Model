@@ -1,3 +1,4 @@
+import java.util.Scanner;
 
 /**
  * Write a description of class PersonalPlan here.
@@ -16,6 +17,15 @@ public class PersonalPlan extends AIModel
     }
     
     //method to buy prompts
+    public String buyPrompts(int numberOfPrompts){
+        if (numberOfPrompts<0){
+            return "Please enter a positive value OR Upgrade to ProPlan.";
+        }
+        else{
+            remainingPrompts=remainingPrompts+numberOfPrompts;
+            return "The prompts have been succesfully added. The remaining prompts now are: "+remainingPrompts;
+        }
+    }
     
     
     
