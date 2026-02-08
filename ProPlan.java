@@ -14,4 +14,17 @@ public class ProPlan extends AIModel
        super(modelName,price,modelParameterCount,contextWindowSize);
        this.availableTeamSlots=availableTeamSlots;
     }
+    
+    //method to add team member
+    public String addTeamMember(String teamMemberName){
+        if(availableTeamSlots>=1){
+            availableTeamSlots=availableTeamSlots-1;
+            return "Team member "+teamMemberName+ "has been succesfully added to the team." + "\n" +
+                   "Remaining slots: " + availableTeamSlots; 
+        }
+        else{
+            return "No available team slots.";
+        }
+    }
+    
 }
