@@ -27,6 +27,24 @@ public class PersonalPlan extends AIModel
         }
     }
     
+    //method to enter propmpts
+    public String enterPrompts(String promptText, int expectedOutputLength){
+        if(remainingPrompts>0){
+            remainingPrompts=remainingPrompts - 1;
+            return "Prompt details" + "\n "+
+                    "Prompt text: " + promptText + "\n" +
+                    "Expected Tokens (Output Length): " + expectedOutputLength + "\n" +
+                    "Reamining Prompts: " + remainingPrompts;
+        }
+        else{
+            return "The monthly plan limit has been reached. Please purchase more prompts if you wish to continue or Upgrade to ProPlan.";
+        }
+            
+    }
+    
+    
+    
+    
     
     
    

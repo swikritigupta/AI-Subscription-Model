@@ -48,6 +48,6 @@ public class AIModel
          + "Model Name: " + this.modelName + "\n"
          + "Price (per 1 Lakh tokens): " + this.price + "\n"
          + "Parameter Count (in billions): " + this.modelParameterCount + "\n"
-         + "Context Window Size: " + this.contextWindowSize;
+         + "Context Window Size: " + this.contextWindowSize+"\n";
     }
 }
