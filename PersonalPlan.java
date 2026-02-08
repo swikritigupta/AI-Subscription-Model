@@ -42,10 +42,12 @@ public class PersonalPlan extends AIModel
             
     }
     
-    
-    
-    
-    
-    
+
+    //display with Overriding
+    @Override
+    public String display(){
+         return super.display() + 
+                 "Remaining monthly prompts: " + this.remainingPrompts + "\n";
+    }
    
 }
