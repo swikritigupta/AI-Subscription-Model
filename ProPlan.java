@@ -19,12 +19,19 @@ public class ProPlan extends AIModel
     public String addTeamMember(String teamMemberName){
         if(availableTeamSlots>=1){
             availableTeamSlots=availableTeamSlots-1;
-            return "Team member "+teamMemberName+ "has been succesfully added to the team." + "\n" +
+            return "Team member "+teamMemberName+ " has been successfully added to the team." + "\n" +
                    "Remaining slots: " + availableTeamSlots; 
         }
         else{
             return "No available team slots.";
         }
+    }
+    
+    //method to remove team member
+    public String removeTeamMember(String teamMemberName){
+            availableTeamSlots=availableTeamSlots+1;
+            return "Team member "+teamMemberName+ " has been successfully removed from the team." + "\n" +
+                   "Remaining slots: " + availableTeamSlots; 
     }
     
 }
